@@ -1,0 +1,12 @@
+[
+  {
+    "id": 0,
+    "title": "М-1",
+    "title2": "Магазин",
+    "imgUrl": "/img/content/red-apple.jpg",
+    "price": 34,
+    "pointX": [5, 15],
+    "pointY": [5, 20],
+    "chain": "line"
+  }
+]

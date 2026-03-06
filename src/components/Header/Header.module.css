@@ -1,0 +1,65 @@
+@font-face {
+  font-family: "Fira Code";
+  src: url("../../../public/fonts/Menlo-Regular.ttf") format("ttf");
+  font-weight: normal;
+  font-style: normal;
+}
+body {
+  font-family: "Fira Code", monospace;
+  margin: 0; /* Добавляем сброс отступов */
+}
+.header {
+  background-color: #fff7f7;
+  color: rgb(72, 72, 72);
+  display: flex;
+  padding: 10px 12px;
+  align-items: center;
+  gap: 6px;
+  min-height: 20px; /* Изменяем на min-height */
+}
+.logo {
+  color: rgb(72, 72, 72);
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  user-select: none;
+  font-weight: bold;
+  line-height: 1; /* Сбрасываем line-height */
+  margin: 0; /* Сбрасываем отступы */
+  padding: 0; /* Сбрасываем padding */
+}
+.rent {
+  color: #ff2828;
+}
+.slesh {
+  font-size: 15px;
+  color: #ffe2e2;
+  user-select: none;
+  line-height: 1; /* Сбрасываем line-height */
+}
+.Main {
+  color: rgb(72, 72, 72);
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  line-height: 1; /* Сбрасываем line-height */
+  margin: 0; /* Сбрасываем отступы */
+  padding: 0; /* Сбрасываем padding */
+}
+.controlsMain {
+  color: rgb(51, 51, 51);
+  padding: 4px;
+  border-radius: 5px;
+  line-height: 1; /* Сбрасываем line-height */
+  display: flex;
+  align-items: center;
+}
+.controlsMain:hover {
+  background-color: #ffe9e9;
+  color: rgb(55, 55, 55);
+}
+
+.controlsMain.active {
+  background-color: #ffe9e9;
+  color: rgb(55, 55, 55);
+}

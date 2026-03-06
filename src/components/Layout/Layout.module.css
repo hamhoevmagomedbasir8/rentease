@@ -1,0 +1,14 @@
+@font-face {
+  font-family: "Fira Code";
+  src: url("../../../public/fonts/Menlo-Regular.ttf") format("ttf");
+  font-weight: normal;
+  font-style: italic;
+}
+.layout {
+  body {
+    font-family: "Fira Code", monospace;
+  }
+  background-color: rgb(100, 135, 166);
+  height: 100%;
+  width: 100%;
+}
